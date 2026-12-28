@@ -11,4 +11,3 @@
 - `src/`: Mã nguồn VHDL mức RTL (`ps2_rx.vhd`, `note_decoder.vhd`, `tone_generator.vhd`, `ps2_piano_top.vhd`)
 - `sim/`: Mã nguồn Testbench mô phỏng (`tb_ps2_piano_top.vhd`)
 - `constraints/`: Tệp ràng buộc chân phần cứng (`arty_a7_35t.xdc`)
-- `report/`: Báo cáo đồ án (`Báo_Cáo_TTCS_PS2_piano`)
