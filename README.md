@@ -1,7 +1,7 @@
 # Hệ thống Đàn Piano PS/2 trên FPGA Arty A7-35T
 
 - **Sinh viên thực hiện:** Trần Hữu Việt – DT070152 (Lớp DT7A)
-- **Môn học:** Thiết kế hệ thống nhúng – Học viện Kỹ thuật Mật mã
+- **Môn học:** Thực tập cơ sở 2 – Học viện Kỹ thuật Mật mã
 - **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
 
 ## Video Demo thực tế
